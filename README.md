@@ -24,7 +24,7 @@ Sou um profissional de tecnologia apaixonado por resolver problemas, com uma bas
 <div align="center">
   <a href="https://skillicons.dev">
     <!-- Adicionei as tecnologias que você domina baseadas no seu perfil -->
-    <img src="https://skillicons.dev/icons?i=react,vue,angular,js,ts,html,css,tailwind,nodejs,express,py,postgres,mysql&perline=6" alt="Minhas Skills" />
+    <img src="https://skillicons.dev/icons?i=react,vue,angular,js,ts,html,css,tailwind,nodejs,express,py,postgres,mysql&perline=7" alt="Minhas Skills" />
   </a>
 </div>
 
